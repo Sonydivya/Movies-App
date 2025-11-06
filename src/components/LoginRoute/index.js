@@ -36,7 +36,9 @@ class LoginRoute extends Component {
       body: JSON.stringify(userData),
     }
     const response = await fetch(apiUrl, options)
+    console.log(response)
     const data = await response.json()
+    console.log(data)
     if (response.ok) {
       this.onSubmitSuccess(data.jwt_token)
     } else {
